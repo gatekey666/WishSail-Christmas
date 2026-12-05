@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 在线做一张，不用下载 36 MB
+    url: https://wishsail.com
+    about: 自己用、送朋友，想省事可以在这里直接生成一个链接。
+  - name: 商业授权
+    url: https://wishsail.com
+    about: 想用于商业项目，先看许可条款，再联系 support@wishsail.com。
