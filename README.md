@@ -18,7 +18,7 @@
 
 ## 怎么用
 
-1. 下载 [index.html](https://github.com/gatekey666/WishSail-Christmas/releases/download/v1.0.0/index.html)（36 MB），或者从本仓库里拿同名文件。
+1. 下载 [index.html](https://github.com/gatekey666/WishSail-Christmas/releases/download/v1.0.1/index.html)（36 MB），或者从本仓库里拿同名文件。
 2. 双击，用 Chrome、Edge 或 Safari 打开。
 3. 右侧那一列就是全部功能：祝福语、相册、音乐、圣诞布置、手势控制。
 
@@ -111,7 +111,7 @@ Free for personal use. Commercial use needs permission first.
 
 ## How to open it
 
-1. Download [index.html](https://github.com/gatekey666/WishSail-Christmas/releases/download/v1.0.0/index.html) (36 MB), or take the same file from this repo.
+1. Download [index.html](https://github.com/gatekey666/WishSail-Christmas/releases/download/v1.0.1/index.html) (36 MB), or take the same file from this repo.
 2. Double-click it. Chrome, Edge or Safari.
 3. The column on the right is everything: greeting, photos, music, decorations, gestures.
 
