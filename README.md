@@ -8,6 +8,8 @@
 
 个人使用免费。商用需要先取得授权。
 
+[GitHub](https://github.com/gatekey666/WishSail-Christmas) · [Gitee](https://gitee.com/gatekey/WishSail-Christmas) · [在线制作](https://wishsail.com)
+
 **中文** · [English](#english)
 
 </div>
@@ -111,6 +113,8 @@ Safari 从 `file://` 打开时会拦 IndexedDB，本地音乐和照片刷新后�
 A 3D Christmas greeting page in a single HTML file. Double-click it and you have a particle tree you can spin, with your own photos, your own song and your own words on it. It runs without a network connection.
 
 Free for personal use. Commercial use needs permission first.
+
+[GitHub](https://github.com/gatekey666/WishSail-Christmas) · [Gitee](https://gitee.com/gatekey/WishSail-Christmas) · [Make one online](https://wishsail.com)
 
 ## How to open it
 
