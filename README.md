@@ -26,7 +26,7 @@
 
 名字、正文、照片、歌都存在这台设备的浏览器里，下次打开还是上次的样子。
 
-手机上得放到静态托管上访问，GitHub Pages、Cloudflare Pages 都行。iOS 从「文件」里直接开本地 HTML 会很难受，不推荐。
+手机上得放到静态托管上访问，GitHub Pages、Cloudflare Pages 都行。iOS 从「文件」里直接开本地 HTML 会很难受，不推荐。不想折腾托管的，用[我们的在线制作服务](https://wishsail.com)，做完直接给你一条链接。
 
 ## 有什么
 
@@ -121,7 +121,7 @@ First load spends a few seconds pulling particles into a tree, then types the gr
 
 Names, text, photos and the song stay in that browser on that machine. Open it again and everything is where you left it.
 
-On a phone, serve it from static hosting, GitHub Pages or Cloudflare Pages. Opening a local HTML file from the iOS Files app is painful and not worth it.
+On a phone, serve it from static hosting, GitHub Pages or Cloudflare Pages. Opening a local HTML file from the iOS Files app is painful and not worth it. If hosting sounds like a chore, [make one online](https://wishsail.com) and you get a link to send.
 
 ## What is in it
 
