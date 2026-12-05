@@ -4,9 +4,9 @@
 
 # WishSail Christmas
 
-一个 3D 圣诞祝福页，装在一个 HTML 文件里。双击打开，填名字、放照片、换歌、用手势和布置玩，断网也照常。
+一个 HTML 文件装下一棵 3D 圣诞树。双击就能打开，填收件人、放九张照片、换一首自己的歌，断网照用。
 
-个人使用免费。商用需要先取得授权。
+个人使用免费，商用要先问一声。
 
 [GitHub](https://github.com/gatekey666/WishSail-Christmas) · [Gitee](https://gitee.com/gatekey/WishSail-Christmas) · [在线制作](https://wishsail.com)
 
@@ -16,37 +16,39 @@
 
 ---
 
-## 怎么用
+## 打开
 
-1. 下载 [index.html](https://github.com/gatekey666/WishSail-Christmas/releases/download/v1.0.1/index.html)（36 MB），或者从本仓库里拿同名文件。
-2. 双击，用 Chrome、Edge 或 Safari 打开。
-3. 右侧那一列就是全部功能：祝福语、相册、音乐、圣诞布置、手势控制。
+去 Release 下 [index.html](https://github.com/gatekey666/WishSail-Christmas/releases/download/v1.0.2/index.html)，三十来兆。或者在仓库里点这个文件，一样。
 
-名字、正文、照片、歌都留在你这台设备的浏览器里，第一次打开有大约三秒的粒子聚树动画，之后回访会直接从上次的界面继续。
+双击。Chrome、Edge、Safari 都行，不用装东西。
 
-手机上要放在静态托管里访问，比如 GitHub Pages 或 Cloudflare Pages。iOS 从「文件」直接打开本地 HTML 限制很多，体验不好。
+头一回打开会看到粒子从四面聚成树，大概三秒，然后字一个一个打出来。想听音乐得先点一下画面，浏览器不让网页自己出声。
 
-## 能做什么
+名字、正文、照片、歌都存在这台设备的浏览器里，下次打开还是上次的样子。
 
-祝福语面板里改收件人、落款、正文和心形文字，六条预设不够就自己写。九种语言随时切，界面跟着变。
+手机上得放到静态托管上访问，GitHub Pages、Cloudflare Pages 都行。iOS 从「文件」里直接开本地 HTML 会很难受，不推荐。
 
-相册最多九张，选本地 JPG、PNG、WebP，或者把图拖进去。照片不上传。相框挂在树上，切到「静待星光」才露面，单看树的时候画面是干净的。
+## 有什么
 
-音乐默认是 Kevin MacLeod 的八音盒版《Jingle Bells》，也可以换成本地任何一首歌，文件同样不出设备，下次打开还在。
+**祝福语** 改收件人、落款、正文，还有一行浮在心口的小字。六条预设，不够就自己写。九种语言随时换，界面跟着变。
 
-圣诞布置可以拖粒子数量、主色、点缀色、礼盒数和彩球数，松手就生效。
+**相册** 最多九张，本地 JPG、PNG、WebP 拖进去就行。照片不上传。相框平时藏着，切到「静待星光」才从树上挂出来——树本身已经够满了，再挂九个框会显得吵。
 
-手势五种，要摄像头：张开手掌切星光、手掌横移转树、双手比心、握拳回树、拇指食指捏起相框。模型和推理都在本地，画面一帧都不上传。第一次要等进度条走完。
+**音乐** 默认是 Kevin MacLeod 的八音盒版 Jingle Bells，也能换成本地任何一首。选过的会记住。
 
-其他操作：拖动旋转、滚轮缩放、按住 0.17 秒绽放、悬停相框放大、点音符静音、全屏。
+**圣诞布置** 五个滑杆：粒子数量、主色、点缀色、礼盒数、彩球数。拖着看，松手就留下。
 
-## 为什么 36 MB
+**手势** 要开摄像头，一共五个：张开手掌切星光、手掌横移转树、双手比心、握拳回树、拇指食指捏起相框。识别在这台机器上跑，画面不出设备。模型是打包在文件里的，第一次打开得等进度条走完。
 
-手势识别模型 19 MB，九种语言的手写字体 3.6 MB，默认配乐 1.9 MB，都在这个文件里。换来的是一根网线都不用插也能识别手势。
+其余的操作不用记：拖动转、滚轮缩放、按住 0.17 秒粒子散开、鼠标靠近相框它会凑过来、点音符静音、全屏。
 
-不需要手势的话，用编辑器删掉以 `window.__AURORA_ASSETS__=` 开头的那一整行，文件掉到 10 MB 左右。手势按钮会提示模型加载失败，其他功能照常。
+## 三十多兆花在哪
 
-## 和线上版的差别
+手势模型 19 MB，九种语言的手写字体 3.6 MB，那首默认的曲子 1.9 MB。都塞进了同一个文件，所以拔了网线手势还能用。
+
+如果你不需要手势，用编辑器搜 `window.__AURORA_ASSETS__=`，把那一整行删掉，文件会掉到十兆出头。点手势会提示模型没加载上，别的一概照常。
+
+## 和线上版比
 
 | 功能 | 这个仓库 | [wishsail.com](https://wishsail.com) |
 | --- | --- | --- |
@@ -60,38 +62,40 @@
 | 彩蛋、节日皮肤、生日模板 | 没有 | 有 |
 | 去水印、自定义域名 | 没有 | 有 |
 
-自己用、送朋友、课堂上演示，这个文件够了。想让对方点开一个链接就看到，不用下 36 MB 的东西，那是线上版干的活。
+自己留着玩、发给朋友、上课放一下，这个文件够用。想让人点个链接就看见、手机里不用多存三十兆，那得用线上版。
 
-## 改默认内容
+## 改成自己的
 
-`index.html` 没有压缩，能直接读。用编辑器搜下面这些就能改：
+`index.html` 没有压缩，记事本能打开。搜这些词，改起来不费劲：
 
 | 想改 | 搜 |
 | --- | --- |
 | 默认收件人 | `demo.recipient` |
 | 默认正文 | `demo.message` |
 | 默认落款 | `demo.sender` |
-| 左上角链接 | `wishsail.com` |
+| 左上角那个链接 | `wishsail.com` |
 | 默认配色 | `primary:` 和 `accent:` |
 | 默认配乐 | `__WISHSail_TRACK__` |
 
-改之前先复制一份，改坏了重新下载就行。
+动手前先复制一份。改坏了重新下就行，反正不花钱。
 
 ## 许可
 
-采用 [PolyForm Noncommercial License 1.0.0](LICENSE)。自己玩、学习、送家人朋友、课堂、公益机构、学校、政府单位，都算条款里的非商业用途，不用问，也不用付钱。改颜色、改文案、换照片、去掉署名，随你。
+[PolyForm Noncommercial License 1.0.0](LICENSE)。
 
-拿来卖、放进付费产品、做 SaaS、代客户交付、卖模板、带货页、广告变现，这些不在授权范围内。要用的话发邮件到 support@wishsail.com，单独谈商业授权。
+自己用、学习、送人、课堂、公益机构、学校、政府单位，都算非商业，不用问也不用付钱。改颜色、改文案、换照片、把署名去掉，都随你。
 
-条款以 [LICENSE](LICENSE) 的英文原文为准，那份文件就是 PolyForm 官方全文，只多了一行 `Required Notice`。第三方素材各自保留原授权，见 [NOTICE.md](NOTICE.md)，其中默认配乐是 CC BY 3.0，页面里的署名请不要删。
+拿去卖、做成付费产品的一部分、上架成服务、替客户交付、打包进付费模板、放到带货页或者靠广告赚钱，这些不在授权里。要用就发邮件到 support@wishsail.com，单独谈。
+
+以 [LICENSE](LICENSE) 的英文原文为准，那是 PolyForm 官方全文，末尾多一行 `Required Notice`。文件里带的配乐、字体、手势模型各有各的授权，列在 [NOTICE.md](NOTICE.md)。默认配乐是 CC BY 3.0，音乐面板里那行署名别删。
 
 ## 隐私
 
-这个文件不联网。祝福语和布置参数在 `localStorage`，照片和音乐在 `IndexedDB`。换设备、换浏览器就是空的。
+这个文件不联网。祝福语和布置参数在 `localStorage`，照片和音乐在 `IndexedDB`。换台电脑、换个浏览器，打开就是空的。
 
-想清空：浏览器设置里删掉这个文件的站点数据，或者开一个无痕窗口。
+想清掉：浏览器设置里删掉这个文件的站点数据，或者开无痕窗口。
 
-Safari 从 `file://` 打开时会拦 IndexedDB，本地音乐和照片刷新后不保留，Chrome 正常。手机端建议走静态托管，用 https 打开。
+Safari 从 `file://` 打开会拦 IndexedDB，本地音乐和照片刷新后不保留，Chrome 没这问题。手机上还是走静态托管、用 https 比较省心。
 
 ---
 
@@ -103,41 +107,41 @@ Safari 从 `file://` 打开时会拦 IndexedDB，本地音乐和照片刷新后�
 
 # English
 
-A 3D Christmas greeting page in a single HTML file. Double-click it and you have a particle tree you can spin, with your own photos, your own song and your own words on it. It runs without a network connection.
+A 3D Christmas tree that lives inside one HTML file. Double-click it, put in a name, add nine photos, swap in your own song. Works with the wifi off.
 
-Free for personal use. Commercial use needs permission first.
+Free to use yourself. Ask first if it is for business.
 
-[GitHub](https://github.com/gatekey666/WishSail-Christmas) · [Gitee](https://gitee.com/gatekey/WishSail-Christmas) · [Make one online](https://wishsail.com)
+## Opening it
 
-## How to open it
+Grab [index.html](https://github.com/gatekey666/WishSail-Christmas/releases/download/v1.0.2/index.html) from the release, about 36 MB. Or click the same file in this repo.
 
-1. Download [index.html](https://github.com/gatekey666/WishSail-Christmas/releases/download/v1.0.1/index.html) (36 MB), or take the same file from this repo.
-2. Double-click it. Chrome, Edge or Safari.
-3. The column on the right is everything: greeting, photos, music, decorations, gestures.
+Double-click. Chrome, Edge or Safari. Nothing to install.
 
-Your name, text, photos and song stay in the browser on your own machine. The first load spends about three seconds gathering particles into the tree, then it types the greeting out.
+First load spends a few seconds pulling particles into a tree, then types the greeting out. You have to click the page before music plays; browsers do not let a page start on its own.
 
-On a phone, put the file behind static hosting such as GitHub Pages or Cloudflare Pages. Opening a local HTML file straight from the iOS Files app is more trouble than it is worth.
+Names, text, photos and the song stay in that browser on that machine. Open it again and everything is where you left it.
 
-## What it does
+On a phone, serve it from static hosting, GitHub Pages or Cloudflare Pages. Opening a local HTML file from the iOS Files app is painful and not worth it.
 
-The greeting panel edits the recipient, the signature, the message and a short line that floats inside the heart. Six presets, or write your own. Nine interface languages, switchable at any time.
+## What is in it
 
-The album takes up to nine JPG, PNG or WebP files, picked or dragged in. Nothing is uploaded. Frames hang on the tree and only appear in Starlight mode, so the tree stays clean when you are just looking at it.
+**The greeting.** Recipient, signature, message, plus a short line that floats inside the heart. Six presets if you do not feel like writing. Nine interface languages.
 
-Music starts with Kevin MacLeod's music-box take on Jingle Bells. You can swap in any local file you like. It stays on your machine and comes back next time you open the page.
+**Photos.** Up to nine, JPG, PNG or WebP, dragged straight in. Nothing is uploaded. The frames stay hidden until you switch to Starlight; the tree is already busy enough without nine rectangles hanging on it.
 
-Decorations: particle count, primary colour, accent colour, number of gifts, number of baubles. Dragging applies immediately.
+**Music.** Kevin MacLeod's music-box take on Jingle Bells by default. Swap in any local file. It remembers what you picked.
 
-Five hand gestures, camera required: open palm switches to starlight, a sideways palm spins the tree, two hands make a heart, a fist returns to the tree, thumb and index pinch pulls a frame forward. The model and the inference both run locally. No frame leaves the device.
+**Decorations.** Five sliders for particle count, primary colour, accent colour, gifts and baubles.
 
-Everything else: drag to rotate, scroll to zoom, hold for 0.17 s to scatter the particles, hover a frame to bring it closer, click the note to mute, fullscreen.
+**Gestures.** Camera required. Open palm switches to starlight, a sideways palm spins the tree, two hands make a heart, a fist goes back to the tree, thumb and index pinch pulls a frame forward. Recognition runs on your machine, frames never leave it. The model is inside the file, so the first run waits for a progress bar.
 
-## Why 36 MB
+Everything else is muscle memory: drag to rotate, scroll to zoom, hold for 0.17 s to scatter, hover a frame and it comes closer, click the note to mute, fullscreen.
 
-The hand model is 19 MB, the nine hand-writing fonts are 3.6 MB, the default track is 1.9 MB. All of it is inside the file, which is why gestures still work with the network cable pulled out.
+## Where the 36 MB goes
 
-If you do not need gestures, delete the single line starting with `window.__AURORA_ASSETS__=`. The file drops to about 10 MB and the gesture button reports a model load failure. Everything else keeps working.
+19 MB of hand model, 3.6 MB of hand-writing fonts for nine languages, 1.9 MB of music. All inside the same file, which is why gestures still work with the cable pulled.
+
+No need for gestures? Search for `window.__AURORA_ASSETS__=` and delete that whole line. The file drops to about ten megabytes. The gesture button will say the model failed to load; the rest is unaffected.
 
 ## Compared with the hosted version
 
@@ -153,18 +157,18 @@ If you do not need gestures, delete the single line starting with `window.__AURO
 | Easter eggs, seasonal skins, birthday template | no | yes |
 | No watermark, custom domain | no | yes |
 
-For your own use, for a friend, for a classroom, this file is enough. Making a link that someone can open without downloading 36 MB is what the hosted version is for.
+For yourself, for a friend, for a class: this file is enough. Asking someone to tap a link instead of storing 36 MB on their phone is the other thing.
 
-## Changing the defaults
+## Making it yours
 
-`index.html` is not minified, so you can read and edit it. Search for these:
+`index.html` is not minified, so any text editor will do.
 
 | To change | Search for |
 | --- | --- |
 | Default recipient | `demo.recipient` |
 | Default message | `demo.message` |
 | Default signature | `demo.sender` |
-| Link in the top-left badge | `wishsail.com` |
+| The link in the top-left badge | `wishsail.com` |
 | Default colours | `primary:` and `accent:` |
 | Default track | `__WISHSail_TRACK__` |
 
@@ -172,19 +176,21 @@ Copy the file before you edit. If it breaks, download it again.
 
 ## Licence
 
-[PolyForm Noncommercial License 1.0.0](LICENSE). Your own page, a page for family or friends, study, a classroom, a charity, a school, a government body: all noncommercial under those terms, no permission needed, no payment. Change the colours, rewrite the copy, swap the photos, remove the credit, all fine.
+[PolyForm Noncommercial License 1.0.0](LICENSE).
 
-Selling it, shipping it inside a paid product, running it as a service, delivering it to a client, bundling it into a paid template or an ad-funded page: not covered. Email support@wishsail.com and we can license it separately.
+Your own page, study, a gift for someone, a classroom, a charity, a school, a government body: all noncommercial, no permission needed, no payment. Change the colours, rewrite the copy, swap the photos, drop the credit, all fine.
 
-The English text in [LICENSE](LICENSE) is the official PolyForm wording, plus one `Required Notice` line. Bundled assets keep their own licences, listed in [NOTICE.md](NOTICE.md). The default track is CC BY 3.0, so leave the credit in the music panel alone.
+Selling it, shipping it inside a paid product, running it as a service, delivering it to a client, bundling it into a paid template, an affiliate page or an ad-funded page: not covered. Email support@wishsail.com and we can sort out a licence.
+
+The English text in [LICENSE](LICENSE) is the official PolyForm wording, with one `Required Notice` line at the end. The track, the fonts and the hand model keep their own licences, listed in [NOTICE.md](NOTICE.md). The default track is CC BY 3.0, so leave the credit in the music panel where it is.
 
 ## Privacy
 
-No network. Greeting text and decorations live in `localStorage`, photos and music in `IndexedDB`. Another device or another browser starts empty.
+No network. Text and decoration settings live in `localStorage`, photos and music in `IndexedDB`. Another machine, another browser, an empty page.
 
-To wipe it, clear the site data for this file in your browser settings, or open it in a private window.
+To wipe it, clear the site data for this file, or open it in a private window.
 
-Safari blocks IndexedDB on `file://`, so local music and photos do not survive a reload there. Chrome is fine. On a phone, serve it over https.
+Safari blocks IndexedDB on `file://`, so local music and photos do not survive a reload there. Chrome is fine. On a phone, serving it over https is the smoother path.
 
 ---
 

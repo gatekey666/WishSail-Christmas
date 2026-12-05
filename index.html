@@ -12101,16 +12101,6 @@ html[lang^=fr] .rail button {
   letter-spacing: 0.16em;
   line-height: 1;
 }
-.offline-brand em {
-  font-style: normal;
-  font-size: 9px;
-  letter-spacing: 0.16em;
-  text-transform: lowercase;
-  color: rgba(214, 231, 246, 0.46);
-  padding-left: 10px;
-  border-left: 1px solid rgba(214, 235, 255, 0.14);
-  line-height: 1.2;
-}
 .offline-brand:hover {
   border-color: rgba(246, 209, 143, 0.48);
   background: rgba(12, 24, 34, 0.62);
@@ -12383,9 +12373,6 @@ select.text-input {
   }
   .offline-brand span {
     font-size: 14px;
-  }
-  .offline-brand em {
-    display: none;
   }
   .overlay.is-offline .topright {
     top: 16px;
@@ -73430,7 +73417,6 @@ void main() {
   // src/i18n/offline-copy.js
   var OFFLINE_TEXT = {
     en: {
-      "brand.tag": "open source \xB7 offline",
       "rail.blessing": "Greeting",
       "rail.album": "Photos",
       "rail.music": "Music",
@@ -73459,7 +73445,6 @@ void main() {
       "guide.online": "This build runs offline. Want a link you can send, one that opens on someone else\u2019s phone? Make it at {url}."
     },
     es: {
-      "brand.tag": "c\xF3digo abierto \xB7 sin conexi\xF3n",
       "rail.blessing": "Mensaje",
       "rail.album": "Fotos",
       "rail.music": "M\xFAsica",
@@ -73488,7 +73473,6 @@ void main() {
       "guide.online": "Esta versi\xF3n funciona sin conexi\xF3n. Si quieres un enlace para enviar, que se abra en el m\xF3vil de otra persona, cr\xE9alo en {url}."
     },
     it: {
-      "brand.tag": "open source \xB7 offline",
       "rail.blessing": "Messaggio",
       "rail.album": "Foto",
       "rail.music": "Musica",
@@ -73517,7 +73501,6 @@ void main() {
       "guide.online": "Questa versione funziona offline. Se vuoi un link da mandare, che si apra sul telefono di un\u2019altra persona, crealo su {url}."
     },
     pt: {
-      "brand.tag": "c\xF3digo aberto \xB7 offline",
       "rail.blessing": "Mensagem",
       "rail.album": "Fotos",
       "rail.music": "M\xFAsica",
@@ -73546,7 +73529,6 @@ void main() {
       "guide.online": "Esta vers\xE3o funciona offline. Se quiser um link para enviar, que abra no celular de outra pessoa, crie em {url}."
     },
     zh: {
-      "brand.tag": "\u5F00\u6E90\u79BB\u7EBF\u7248",
       "rail.blessing": "\u795D\u798F\u8BED",
       "rail.album": "\u76F8\u518C",
       "rail.music": "\u97F3\u4E50",
@@ -73575,7 +73557,6 @@ void main() {
       "guide.online": "\u8FD9\u4E00\u7248\u5B8C\u5168\u79BB\u7EBF\u3002\u60F3\u505A\u4E00\u4E2A\u80FD\u53D1\u51FA\u53BB\u3001\u5BF9\u65B9\u70B9\u5F00\u5C31\u770B\u7684\u94FE\u63A5\uFF0C\u53BB {url} \u5728\u7EBF\u5236\u4F5C\u3002"
     },
     ko: {
-      "brand.tag": "\uC624\uD508\uC18C\uC2A4 \uC624\uD504\uB77C\uC778\uD310",
       "rail.blessing": "\uCD95\uD558 \uBB38\uAD6C",
       "rail.album": "\uC0AC\uC9C4",
       "rail.music": "\uC74C\uC545",
@@ -73604,7 +73585,6 @@ void main() {
       "guide.online": "\uC774 \uBC84\uC804\uC740 \uC624\uD504\uB77C\uC778\uC73C\uB85C \uB3D9\uC791\uD569\uB2C8\uB2E4. \uC0C1\uB300\uBC29 \uD3F0\uC5D0\uC11C \uBC14\uB85C \uC5F4\uB9AC\uB294 \uB9C1\uD06C\uB97C \uB9CC\uB4E4\uACE0 \uC2F6\uB2E4\uBA74 {url}\uC5D0\uC11C \uB9CC\uB4E4\uC5B4 \uBCF4\uC138\uC694."
     },
     ja: {
-      "brand.tag": "\u30AA\u30FC\u30D7\u30F3\u30BD\u30FC\u30B9\u30FB\u30AA\u30D5\u30E9\u30A4\u30F3\u7248",
       "rail.blessing": "\u30E1\u30C3\u30BB\u30FC\u30B8",
       "rail.album": "\u5199\u771F",
       "rail.music": "\u97F3\u697D",
@@ -73633,7 +73613,6 @@ void main() {
       "guide.online": "\u3053\u306E\u7248\u306F\u30AA\u30D5\u30E9\u30A4\u30F3\u3067\u52D5\u304D\u307E\u3059\u3002\u76F8\u624B\u306E\u30B9\u30DE\u30DB\u3067\u958B\u304F\u30EA\u30F3\u30AF\u304C\u6B32\u3057\u3044\u3068\u304D\u306F\u3001{url} \u3067\u3069\u3046\u305E\u3002"
     },
     fr: {
-      "brand.tag": "libre \xB7 hors ligne",
       "rail.blessing": "Message",
       "rail.album": "Photos",
       "rail.music": "Musique",
@@ -73662,7 +73641,6 @@ void main() {
       "guide.online": "Cette version fonctionne hors ligne. Pour un lien \xE0 envoyer, qui s\u2019ouvre sur le t\xE9l\xE9phone de quelqu\u2019un d\u2019autre, passez par {url}."
     },
     de: {
-      "brand.tag": "Open Source \xB7 offline",
       "rail.blessing": "Gru\xDFtext",
       "rail.album": "Fotos",
       "rail.music": "Musik",
@@ -74276,7 +74254,7 @@ void main() {
       {
         className: "overlay is-viewer is-offline" + (photoFocused ? " is-photo-focus" : "") + (!introDone && !bootError ? " is-intro" : "") + (chromeReady || bootError ? " is-chrome" : "")
       },
-      /* @__PURE__ */ import_react6.default.createElement("a", { className: "offline-brand", href: "https://wishsail.com", target: "_blank", rel: "noreferrer" }, /* @__PURE__ */ import_react6.default.createElement(Snowflake, { size: 15, strokeWidth: 1.4 }), /* @__PURE__ */ import_react6.default.createElement("span", null, "WishSail"), /* @__PURE__ */ import_react6.default.createElement("em", null, ot2("brand.tag"))),
+      /* @__PURE__ */ import_react6.default.createElement("a", { className: "offline-brand", href: "https://wishsail.com", target: "_blank", rel: "noreferrer" }, /* @__PURE__ */ import_react6.default.createElement(Snowflake, { size: 15, strokeWidth: 1.4 }), /* @__PURE__ */ import_react6.default.createElement("span", null, "WishSail")),
       /* @__PURE__ */ import_react6.default.createElement("div", { className: bootError ? "flat-card" : "viewer-head" }, /* @__PURE__ */ import_react6.default.createElement("div", { className: "headline" }, /* @__PURE__ */ import_react6.default.createElement("h1", { className: introDone && !bootError ? "is-title-in" : "" }, "Merry Christmas"), headline.recipient && /* @__PURE__ */ import_react6.default.createElement(TypedText, { as: "p", className: "headline__to", text: t2("home.salutation", { name: headline.recipient }), active: textStarted, speed: 55 }), /* @__PURE__ */ import_react6.default.createElement(
         TypedText,
         {
