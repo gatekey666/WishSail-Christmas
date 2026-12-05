@@ -46,12 +46,6 @@
 
 不需要手势的话，用编辑器删掉以 `window.__AURORA_ASSETS__=` 开头的那一整行，文件掉到 10 MB 左右。手势按钮会提示模型加载失败，其他功能照常。
 
-## 没有放进来
-
-雪橇彩蛋、比 V 召唤、摇一摇借风。分享链接、页面托管、收款、访问统计、访客上传、模板市场。
-
-所以这个文件里没有一行联网代码。打开开发者工具的网络面板，换照片、换音乐、开手势，全程零请求。
-
 ## 和线上版的差别
 
 | 功能 | 这个仓库 | [wishsail.com](https://wishsail.com) |
@@ -63,7 +57,6 @@
 | 祝福语自定义、圣诞布置 | 有 | 有 |
 | 分享链接、二维码、打开记录 | 没有 | 有 |
 | 照片帮你存、链接长期有效 | 没有 | 有 |
-| 收款、发票、退款 | 没有 | 有 |
 | 彩蛋、节日皮肤、生日模板 | 没有 | 有 |
 | 去水印、自定义域名 | 没有 | 有 |
 
@@ -86,11 +79,11 @@
 
 ## 许可
 
-个人使用免费：自己玩、送给家人朋友、课堂教学、非营利的公益演示，都不用问，也不用付钱。改颜色、改文案、换照片、去掉署名，随你。
+采用 [PolyForm Noncommercial License 1.0.0](LICENSE)。自己玩、学习、送家人朋友、课堂、公益机构、学校、政府单位，都算条款里的非商业用途，不用问，也不用付钱。改颜色、改文案、换照片、去掉署名，随你。
 
-商用不行。把这份代码或它的改动版拿去做付费产品、SaaS、客户交付、模板售卖、带货页面、广告变现，都需要先取得书面授权。发邮件到 support@wishsail.com 说明用途就行。
+拿来卖、放进付费产品、做 SaaS、代客户交付、卖模板、带货页、广告变现，这些不在授权范围内。要用的话发邮件到 support@wishsail.com，单独谈商业授权。
 
-完整条款见 [LICENSE](LICENSE)。第三方素材各自保留原授权，见 [NOTICE.md](NOTICE.md)，其中默认配乐是 CC BY 3.0，页面里的署名请不要删。
+条款以 [LICENSE](LICENSE) 的英文原文为准，那份文件就是 PolyForm 官方全文，只多了一行 `Required Notice`。第三方素材各自保留原授权，见 [NOTICE.md](NOTICE.md)，其中默认配乐是 CC BY 3.0，页面里的署名请不要删。
 
 ## 隐私
 
@@ -146,12 +139,6 @@ The hand model is 19 MB, the nine hand-writing fonts are 3.6 MB, the default tra
 
 If you do not need gestures, delete the single line starting with `window.__AURORA_ASSETS__=`. The file drops to about 10 MB and the gesture button reports a model load failure. Everything else keeps working.
 
-## What is not here
-
-The sleigh easter egg, the V-sign summon, the phone shake. Share links, hosting, checkout, analytics, visitor uploads, template marketplace.
-
-Which means there is no networking code in the file at all. Open the network panel in devtools and swap photos, swap music, turn on gestures: zero requests.
-
 ## Compared with the hosted version
 
 | | This repo | [wishsail.com](https://wishsail.com) |
@@ -163,7 +150,6 @@ Which means there is no networking code in the file at all. Open the network pan
 | Custom greeting, decorations | yes | yes |
 | Share link, QR code, open tracking | no | yes |
 | We store the photos, link stays live | no | yes |
-| Checkout, invoices, refunds | no | yes |
 | Easter eggs, seasonal skins, birthday template | no | yes |
 | No watermark, custom domain | no | yes |
 
@@ -186,11 +172,11 @@ Copy the file before you edit. If it breaks, download it again.
 
 ## Licence
 
-Personal use is free: your own page, a page for family or friends, a classroom, a non-profit demo. No permission needed, no payment. Change the colours, rewrite the copy, swap the photos, remove the credit, all fine.
+[PolyForm Noncommercial License 1.0.0](LICENSE). Your own page, a page for family or friends, study, a classroom, a charity, a school, a government body: all noncommercial under those terms, no permission needed, no payment. Change the colours, rewrite the copy, swap the photos, remove the credit, all fine.
 
-Commercial use is not. Selling it, shipping it inside a paid product, running it as a service, delivering it to a client, bundling it into a paid template or an ad-funded page: ask first. Email support@wishsail.com with what you have in mind.
+Selling it, shipping it inside a paid product, running it as a service, delivering it to a client, bundling it into a paid template or an ad-funded page: not covered. Email support@wishsail.com and we can license it separately.
 
-Full terms in [LICENSE](LICENSE). Bundled assets keep their own licences, listed in [NOTICE.md](NOTICE.md). The default track is CC BY 3.0, so leave the credit in the music panel alone.
+The English text in [LICENSE](LICENSE) is the official PolyForm wording, plus one `Required Notice` line. Bundled assets keep their own licences, listed in [NOTICE.md](NOTICE.md). The default track is CC BY 3.0, so leave the credit in the music panel alone.
 
 ## Privacy
 

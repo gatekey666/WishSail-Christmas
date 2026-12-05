@@ -1,6 +1,6 @@
 # 第三方素材与授权
 
-`index.html` 里内联了下面这些资源，各自的授权跟着项目的 WishSail Christmas License 不是一回事，下面每一条都独立成立。
+`index.html` 里内联了下面这些资源，各自的授权跟项目的 PolyForm Noncommercial 1.0.0 不是一回事，下面每一条都独立成立。
 
 ## 音乐
 
